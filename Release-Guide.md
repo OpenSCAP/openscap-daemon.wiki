@@ -4,7 +4,6 @@ Release:
 
 1. Check version in openscap_daemon/version.py
 1. git tag; git push --tags
-1. cd build; make package_source
 1. python setup.py sdist
 1. upload the tarball to github release
 
