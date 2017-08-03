@@ -3,7 +3,7 @@ This helps me to prevent mistakes when releasing new versions.
 Release:
 
 1. Check version in openscap_daemon/version.py
-1. git tag; git push --tags
+1. git tag $version; git push --tags
 1. python setup.py sdist
 1. upload the tarball to github release
 
