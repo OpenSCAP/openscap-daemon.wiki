@@ -20,6 +20,8 @@ Fedora:
 
 1. Build for rawhide
 1. Build and push bodhi updates
+1. Build the image and push to docker hub
+1. Build the image and push to Fedora registry - https://fedoraproject.org/wiki/Changes/FedoraDockerRegistry
 
 Version bump:
 
